@@ -5,7 +5,7 @@ scipy = ""
 
 [pip.deps]
 fusion-blossom = ">=0.2.13"
-ldpc = ">=2.2.8"
+ldpc = ">=2.2.8, <3"
 mwpf = ">=0.2.6"
 panqec = ">=0.1.7"
 pymatching = ""
