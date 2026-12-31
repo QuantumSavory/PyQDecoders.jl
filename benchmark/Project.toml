@@ -1,0 +1,3 @@
+[deps]
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+PyQDecoders = "17f5de1a-9b79-4409-a58d-4d45812840f7"
