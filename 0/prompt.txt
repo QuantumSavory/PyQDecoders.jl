@@ -1,0 +1,1 @@
+Recheck CI on PyQDecoders.jl #59. If green, merge it and prepare a patch release so QuantumClifford picks up the fix. Rerun the benchmark once the release is registered.
